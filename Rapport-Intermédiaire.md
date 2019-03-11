@@ -34,7 +34,7 @@ Il reste encore à concevoir l’interface java et d’utiliser les scripts en c
 						 			
 # Schéma 
 1. Schéma électronique finalisé
-PHOTO 
+
 1. Schéma définitif de la carte		
 PHOTO
 		
@@ -68,10 +68,10 @@ Ce projet nous permet de bien établir un plan de travail et de mieux gérer not
 # Projection future
 ***
 
-En ce qui concerne les pistes envisagées pour la suite du développement du projet, nous pensons que cette application peut également servir dans de nombreux domaines. 
-pour respecter la chaîne du froid dans des camions transportant des produits surgelés, si la température est trop élevé une alerte sera envoyé. <br>
-au cas ou il y a une température ambiante trop haute dans les datas center une alerte sera envoyé.	
-dans des salles de classe dans des pays froids, si il fait trop froid une alerte sera envoyé aux élèves et aux professeurs pour ne pas venir à l’école. <br>
+En ce qui concerne les pistes envisagées pour la suite du développement du projet, nous pensons que cette application peut également servir dans de nombreux domaines. <br>
+- pour respecter la chaîne du froid dans des camions transportant des produits surgelés, si la température est trop élevé une alerte sera envoyé. <br>
+- au cas ou il y a une température ambiante trop haute dans les datas center une alerte sera envoyé. <br>
+- dans des salles de classe dans des pays froids, si il fait trop froid une alerte sera envoyé aux élèves et aux professeurs pour ne pas venir à l’école. <br>
 
 		 	 	 		
 			
