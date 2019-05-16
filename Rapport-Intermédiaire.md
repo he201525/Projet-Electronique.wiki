@@ -1,9 +1,13 @@
 ### Rapport Intermédiaire
 Zita Almasy, Gauthier Bohyn, Thibaut Hermant, Aymeric Ponjée
 ***
-
+Github:
 https://github.com/he201525/Projet-Electronique 
+
+Wiki:
 https://github.com/he201525/Projet-Electronique/wiki 
+
+Trello:
 https://trello.com/b/cpE0EBc2/electronique 
 				
 						
@@ -14,15 +18,15 @@ https://trello.com/b/cpE0EBc2/electronique
 
 Le projet qui nous a été donné dans le cadre du cours Électronique digitale et analyse des signaux consiste à répondre à une demande d’un client factice. On nous a plongé dans une situation spécifique en nous présentant le projet sous ses aspects techniques. Il nous a été demandé de proposer des solutions tout en tenant compte des contraintes du client.  <br>
 L’objectif principale étant de répondre aux attentes du client. Cela est impossible à faire si les étudiants du projet ne s’organise pas en conséquence. 
-Il nous a donc été demander de créer une application qui sera une sonde de température qui envoie au PIC une mesure analogique de la température ambiante d’une pièce.
-Pour cela nous avons du réaliser une carte qui devra non seulement afficher l’information de température sous forme digitale mais aussi signaler une alerte lorsque la température dépasse un seuil critique défini par l’utilisateur. <br>
-Nous avons égalment du mettre en pratique nos connaissances du cours de Développement informatique avancé : application, pour que le PIC puisse communiquer avec une application JAVA. <br>				
+Il nous a donc été demander de créer une application qui sera une sonde de température qui envoie au PIC une mesure analogique de la température ambiante d’une pièce.
+Pour cela nous avons du réaliser une carte qui devra non seulement afficher l’information de température sous forme digitale mais aussi signaler une alerte lorsque la température dépasse un seuil critique défini par l’utilisateur. <br>
+Nous avons égalment du mettre en pratique nos connaissances du cours de Développement informatique avancé : application, pour que le PIC puisse communiquer avec une application JAVA. <br>				
 		
 				
 # Etat du projet 
 ***
 
-1. Etat d’avancement général <br>
+1. Etat d’avancement général <br>
 Nous nous sentons plutôt confiants dans ce projet concernant les échéances du travail. Nous avons tout d’abord commencé par faire le câblage et des simulations du circuit sur Proteus pour être sûr que cela fonctionne correctement pour ensuite travailler sur Eagle. Grâce à une bonne répartition des tâches nous avons pu travailler chacun de notre côté. Les horaires et disponibilités de chaque membre du groupe étant bien différentes. Nous avons par la suite mis nos travaux en commun pour pouvoir avancer dans le projet. <br>
 
 1. Etat d’avancement de la simulation <br>
@@ -32,13 +36,13 @@ Au niveau de la simulation sur Proteus, cela nous a pris du temps au début pour
 Au niveau programmation, nous avons réalisé des scripts de code en c grâce à l’application PIC C Compiler.  Ces scripts ont servi à tester les différents composants connecté au PIC, Notamment les afficheurs 7 segments, la sonde de température, les 2 LEDS et la connection RxTx. Grâce à ces codes que nous avons inséré dans la PIC sur Proteus , nous avons pu tester si chaque composant fonctionnait correctement comme par exemple en affichant un nombre sur les afficheurs, en affichant sur un terminal les données de la sonde, en allumant les leds, ...
 Il reste encore à concevoir l’interface java et d’utiliser les scripts en c pour faire le code final de la PIC. 	<br>  
 						 			
-# Schéma 
-1. Schéma électronique finalisé
+# Schéma 
+1. Schéma électronique finalisé
 
-1. Schéma définitif de la carte		
+1. Schéma définitif de la carte		
 PHOTO
 		
-# Répartition du travail au sein du groupe
+# Répartition du travail au sein du groupe
 ***
 	
 En ce qui concerne la répartition du travail au sein de groupe cela n’a pas été évident au début de trouver notre rythme de croisière. D’une part car tous les membres du groupe ne sont pas dans la même classe mais également car les disponibilitées de chacun ne sont pas les mêmes. <br>
@@ -68,7 +72,7 @@ Ce projet nous permet de bien établir un plan de travail et de mieux gérer not
 # Projection future
 ***
 
-En ce qui concerne les pistes envisagées pour la suite du développement du projet, nous pensons que cette application peut également servir dans de nombreux domaines. <br>
+En ce qui concerne les pistes envisagées pour la suite du développement du projet, nous pensons que cette application peut également servir dans de nombreux domaines. <br>
 - pour respecter la chaîne du froid dans des camions transportant des produits surgelés, si la température est trop élevé une alerte sera envoyé. <br>
 - au cas ou il y a une température ambiante trop haute dans les datas center une alerte sera envoyé. <br>
 - dans des salles de classe dans des pays froids, si il fait trop froid une alerte sera envoyé aux élèves et aux professeurs pour ne pas venir à l’école. <br>
@@ -77,4 +81,4 @@ En ce qui concerne les pistes envisagées pour la suite du développement du p
 			
 				
 # Rappel : <br>					
-Dans le même temps, le fichier EAGLE (*.brd) doit être rendu aux professeurs pour préparer le tirage des PCB (modalités à définir)<br>
+Dans le même temps, le fichier EAGLE (*.brd) doit être rendu aux professeurs pour préparer le tirage des PCB (modalités à définir)<br>
